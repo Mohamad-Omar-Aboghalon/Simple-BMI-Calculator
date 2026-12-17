@@ -4,6 +4,7 @@ A simple web-based BMI calculator built with HTML, CSS, and JavaScript. The proj
 
 <img width="1536" height="1024" alt="bmi project" src="https://github.com/user-attachments/assets/ca396b1a-1adc-4ce3-af16-c0986e0caecb" />
 
+[Live Demo](https://mohamad-omar-aboghalon.github.io/Simple-BMI-Calculator/)
 
 ## Features
 
